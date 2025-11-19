@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<video autoplay muted loop id="myVideo">
+  <source src="vid/edit.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
+
+ 
+      <h1>Porsche</h1>
+    
+
+<button id="myBtn" class="discover" type="button" onclick="alert('Porsche GT3RS')">Discover More</button>
+ 
+
+
+
+<script>
+var video = document.getElementById("myVideo");
+var btn = document.getElementById("myBtn");
+
+function myFunction() {
+  if (video.paused) {
+    video.play();
+    btn.innerHTML = "Pause";
+  } else {
+    video.pause();
+    btn.innerHTML = "Play";
+  }
+}
+
+</script>
+
+</body>
+</html>
